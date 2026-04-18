@@ -1,0 +1,6 @@
+.env
+users.json
+uploads/
+__pycache__/
+venv/
+prueba.py
